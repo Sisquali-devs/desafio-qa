@@ -47,7 +47,7 @@ Deixe pelo menos uma verificação rodando sozinha, por exemplo os testes a cada
   Saber cortar conta a favor.
 - **IA e ferramentas:** use o que quiser. É assim que trabalhamos. Conte onde usou e cite pelo menos uma vez em
   que a resposta da IA estava errada ou você não aceitou. Você precisa saber explicar tudo o que entregar.
-- **Dúvidas:** pergunte. Perguntar faz parte do trabalho. Contato: **[a definir]**.
+- **Dúvidas:** pergunte. Perguntar faz parte do trabalho. Contato: WhatsApp **+55 19 99233-2904**.
 - Não existe resposta única. Queremos ver como você investiga, decide e registra.
 
 ## Como rodar
@@ -84,8 +84,9 @@ Os endereços da API e exemplos de chamadas estão em [docs/exemplos.md](docs/ex
 
 ## Como entregar
 
-1. Crie o seu repositório a partir deste (botão **Use this template**) e deixe-o **privado**.
-2. Dê acesso de leitura à conta **[a definir]**.
+1. Crie o seu repositório a partir deste, pelo botão **Use this template**. Não use o fork: nele as issues vêm
+   desligadas e os pull requests apontam para este repositório.
+2. O repositório pode ser público. Se preferir privado, dê acesso de leitura à conta **muriloSisquali**.
 3. Trabalhe como trabalharia num time: commits, issues e pull requests.
 4. Ao terminar, mande o link do repositório para o contato acima.
 
